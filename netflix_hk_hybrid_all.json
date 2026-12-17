@@ -3396,18 +3396,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg"
     },
     {
-        "title": "Shutter Island",
-        "year": 2010,
-        "genres": "Thriller, Mystery, Crime",
-        "raw_score": 8.2,
-        "weighted_score": 8.19965097173575,
-        "votes": 1704383,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt1130884/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg"
-    },
-    {
         "title": "The Truman Show",
         "year": 1998,
         "genres": "Comedy, Drama",
@@ -3934,6 +3922,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt2581458/",
         "poster_url": "https://image.tmdb.org/t/p/w500/cMIRpZUOXwZcDoGyRJnwrrZQYzW.jpg"
+    },
+    {
+        "title": "Iron Chef",
+        "year": 1993,
+        "genres": "Reality TV",
+        "raw_score": 8.5,
+        "weighted_score": 8.17487227124942,
+        "votes": 1803,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0220265/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/jQup2R8XqIVQxFDv4CfcZXazJe0.jpg"
     },
     {
         "title": "George Carlin's American Dream",
@@ -4653,7 +4653,7 @@
         "platform": "HBO",
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt3061046/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/8zRstOgaipruJPlsHK2diMx4lPy.jpg"
+        "poster_url": "https://image.tmdb.org/t/p/w500/qkcZqbfvXEenUAwoFi6YTBB3WLO.jpg"
     },
     {
         "title": "Business Proposal",
@@ -4702,18 +4702,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt14152756/",
         "poster_url": "https://image.tmdb.org/t/p/w500/iFNri0fwn1WfCoxf3H3v1z8dCm4.jpg"
-    },
-    {
-        "title": "American Vandal",
-        "year": 2017,
-        "genres": "Comedy, Crime (Series)",
-        "raw_score": 8.1,
-        "weighted_score": 8.084301412872842,
-        "votes": 35322,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt6877772/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/hMbVY6f4zfUcX0xf2jo3xZFdrMp.jpg"
     },
     {
         "title": "Hell's Paradise",
@@ -5494,18 +5482,6 @@
         "region": "International / Global Catalog",
         "imdb_url": "https://www.imdb.com/title/tt12567072/",
         "poster_url": "https://image.tmdb.org/t/p/w500/zmyN5Z2VIlgUhK618yE7S8H53OV.jpg"
-    },
-    {
-        "title": "Nodame Cantabile",
-        "year": 2006,
-        "genres": "Drama, Comedy (Series)",
-        "raw_score": 8.2,
-        "weighted_score": 8.004082976621666,
-        "votes": 2687,
-        "platform": "Netflix",
-        "region": "Japanese Cinema / Anime",
-        "imdb_url": "https://www.imdb.com/title/tt0965546/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/rrJWoOlU3URsQzHmVklJcMyMB6b.jpg"
     },
     {
         "title": "18 Again",
@@ -7318,6 +7294,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt29794647/",
         "poster_url": "https://image.tmdb.org/t/p/w500/kxrJArfrDlxukCXiiMDhsEvMXfS.jpg"
+    },
+    {
+        "title": "Lilyhammer",
+        "year": 2012,
+        "genres": "Drama, Comedy, Crime (Series)",
+        "raw_score": 7.9,
+        "weighted_score": 7.886137045210209,
+        "votes": 34996,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt1958961/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/o5I2D5oeIEafpyFw30v11AwkhnB.jpg"
     },
     {
         "title": "Strike",
@@ -9192,6 +9180,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/vWhWbA4w4Pn8WXo3C7VTOzCattZ.jpg"
     },
     {
+        "title": "The Longest Promise",
+        "year": 2023,
+        "genres": "Sci-Fi & Fantasy, Drama (Series)",
+        "raw_score": 7.8,
+        "weighted_score": 7.728391564368901,
+        "votes": 6004,
+        "platform": "Netflix",
+        "region": "Chinese Cinema (Mandarin)",
+        "imdb_url": "https://www.imdb.com/title/tt27460313/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/tZXuGSTGTlI5jYBkgKnUYvIdKG7.jpg"
+    },
+    {
         "title": "Love in the Moonlight",
         "year": 2016,
         "genres": "Comedy, Drama (Series)",
@@ -9622,18 +9622,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt1070874/",
         "poster_url": "https://image.tmdb.org/t/p/w500/ahf5cVdooMAlDRiJOZQNuLqa1Is.jpg"
-    },
-    {
-        "title": "Baby Reindeer",
-        "year": 2024,
-        "genres": "Drama (Series)",
-        "raw_score": 7.7,
-        "weighted_score": 7.69789798206278,
-        "votes": 199458,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt13649112/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/tN9OcbkAOPwHSr1sgMornZtQZBx.jpg"
     },
     {
         "title": "Midnight Mass",
@@ -10126,6 +10114,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt0421030/",
         "poster_url": "https://image.tmdb.org/t/p/w500/38aaxDXz4qim9M85VTzpUecKlq9.jpg"
+    },
+    {
+        "title": "Norsemen",
+        "year": 2016,
+        "genres": "Comedy, Drama (Series)",
+        "raw_score": 7.7,
+        "weighted_score": 7.6831818363832936,
+        "votes": 24623,
+        "platform": "Netflix",
+        "region": "International / Global Catalog",
+        "imdb_url": "https://www.imdb.com/title/tt5905354/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/xCt02AL7i395Nwfq8jbq1C54mvX.jpg"
     },
     {
         "title": "Though I Am an Inept Villainess",
@@ -11470,18 +11470,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt7533152/",
         "poster_url": "https://image.tmdb.org/t/p/w500/yOr7RxHw15MMXNxGMXSmngDqHyI.jpg"
-    },
-    {
-        "title": "Messiah",
-        "year": 2020,
-        "genres": "Drama (Series)",
-        "raw_score": 7.6,
-        "weighted_score": 7.5924362979116315,
-        "votes": 50551,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt7671598/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/qXWSlaizMJ1czYUiVxhgUixVdgJ.jpg"
     },
     {
         "title": "Love",
@@ -13450,18 +13438,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt14586350/",
         "poster_url": "https://image.tmdb.org/t/p/w500/8WchbT0UPQeo3PZ6G01fhccYaQB.jpg"
-    },
-    {
-        "title": "All the Light We Cannot See",
-        "year": 2023,
-        "genres": "Drama (Series)",
-        "raw_score": 7.5,
-        "weighted_score": 7.493661372403426,
-        "votes": 54867,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt15320362/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/5vctOvdEXakZWTJrP8bgPEoCbqS.jpg"
     },
     {
         "title": "All Her Fault",
@@ -17640,18 +17616,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/zEqyD0SBt6HL7W9JQoWwtd5Do1T.jpg"
     },
     {
-        "title": "Rango",
-        "year": 2011,
-        "genres": "Animation, Comedy, Family, Western, Adventure",
-        "raw_score": 7.3,
-        "weighted_score": 7.299144999007588,
-        "votes": 327135,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt1192628/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/A5MP1guV8pbruieG0tnpPIbaJtt.jpg"
-    },
-    {
         "title": "Gremlins",
         "year": 1984,
         "genres": "Fantasy, Horror, Comedy",
@@ -20136,18 +20100,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/yfzmfWGjcmyugH6FZ13WcsUGiNj.jpg"
     },
     {
-        "title": "Chocolat",
-        "year": 2000,
-        "genres": "Comedy, Drama, Romance",
-        "raw_score": 7.2,
-        "weighted_score": 7.198849646442356,
-        "votes": 212628,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0241303/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/lnwPvyj8UR7MetG2pQ92453IIoR.jpg"
-    },
-    {
         "title": "The Ballad of Buster Scruggs",
         "year": 2018,
         "genres": "Western, Comedy",
@@ -20278,18 +20230,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt0139239/",
         "poster_url": "https://image.tmdb.org/t/p/w500/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg"
-    },
-    {
-        "title": "Ratched",
-        "year": 2020,
-        "genres": "Mystery, Drama, Crime (Series)",
-        "raw_score": 7.2,
-        "weighted_score": 7.197021349024948,
-        "votes": 81902,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt7423538/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/cDNxOIm6K5D2W21QyJWZ95sJzQt.jpg"
     },
     {
         "title": "Whale Store xoxo",
@@ -21084,30 +21024,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/sRpz6J8klZRjGsLO7OJQ14ALv89.jpg"
     },
     {
-        "title": "My Strange Hero",
-        "year": 2018,
-        "genres": "Drama, Comedy, Mystery (Series)",
-        "raw_score": 7.3,
-        "weighted_score": 7.169767441860466,
-        "votes": 1800,
-        "platform": "Netflix",
-        "region": "Korean Cinema / K-Film",
-        "imdb_url": "https://www.imdb.com/title/tt9165992/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/ld6bkaFwnYsm7emwZnhsjPXYbo4.jpg"
-    },
-    {
-        "title": "Carol & the End of the World",
-        "year": 2023,
-        "genres": "Animation, Comedy, Drama, Sci-Fi & Fantasy (Series)",
-        "raw_score": 7.2,
-        "weighted_score": 7.169648166501486,
-        "votes": 7722,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt29629770/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/eqXQL8XGvL2tn2NfXKirBHQKo2d.jpg"
-    },
-    {
         "title": "Raising Voices",
         "year": 2024,
         "genres": "Drama (Series)",
@@ -21142,18 +21058,6 @@
         "region": "Japanese Cinema / Anime",
         "imdb_url": "https://www.imdb.com/title/tt39122769/",
         "poster_url": "https://image.tmdb.org/t/p/w500/2b1akkaoutSo3xbykjAKnEb92Rs.jpg"
-    },
-    {
-        "title": "Audrie & Daisy",
-        "year": 2016,
-        "genres": "Documentary",
-        "raw_score": 7.2,
-        "weighted_score": 7.169278996865204,
-        "votes": 7625,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt5278460/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/4AsrmTmKMVs8PmBnu6jNpMekoBj.jpg"
     },
     {
         "title": "Say Hey, Willie Mays!",
@@ -21538,18 +21442,6 @@
         "region": "International / Global Catalog",
         "imdb_url": "https://www.imdb.com/title/tt38681812/",
         "poster_url": "https://image.tmdb.org/t/p/w500/78tzKjQPyZEjOSL0THlWRxH5IAj.jpg"
-    },
-    {
-        "title": "Shaun the Sheep: The Flight Before Christmas",
-        "year": 2021,
-        "genres": "Animation, Comedy, Family",
-        "raw_score": 7.2,
-        "weighted_score": 7.148421052631579,
-        "votes": 4400,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt15857304/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/1eh6Yv6bAU2ghHxP1zgUlMfaOR3.jpg"
     },
     {
         "title": "The Weakest Tamer Began a Journey to Pick Up Trash",
@@ -22380,6 +22272,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/v3QyboWRoA4O9RbcsqH8tJMe8EB.jpg"
     },
     {
+        "title": "Remember Me",
+        "year": 2010,
+        "genres": "Drama, Romance",
+        "raw_score": 7.1,
+        "weighted_score": 7.0987532282482855,
+        "votes": 168085,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt1403981/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/j7umuMiLCHvWT7wYhFKJOTFSokF.jpg"
+    },
+    {
         "title": "John Q",
         "year": 2002,
         "genres": "Drama, Thriller, Crime",
@@ -22534,18 +22438,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt39368539/",
         "poster_url": "https://image.tmdb.org/t/p/w500/jmwdx7qsfiXUZP2C22DkGpcjd1o.jpg"
-    },
-    {
-        "title": "Lords of Dogtown",
-        "year": 2005,
-        "genres": "Drama",
-        "raw_score": 7.1,
-        "weighted_score": 7.096673109217072,
-        "votes": 62772,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0355702/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/k2NiPfydLSwmk28C6qpvpJPuqtq.jpg"
     },
     {
         "title": "The Call",
@@ -22978,6 +22870,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt11860624/",
         "poster_url": "https://image.tmdb.org/t/p/w500/gbw1UhjNyfQR9DGdXfDC81E6WAN.jpg"
+    },
+    {
+        "title": "Miraculous World: New York, United HeroeZ",
+        "year": 2020,
+        "genres": "Animation, Family, Action, Adventure, TV Movie",
+        "raw_score": 7.2,
+        "weighted_score": 7.081470730527334,
+        "votes": 1717,
+        "platform": "Netflix",
+        "region": "French / European Cinema",
+        "imdb_url": "https://www.imdb.com/title/tt12816348/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/9YbyvcrHmY2SVbdfXpb8mC4Fy0g.jpg"
     },
     {
         "title": "BS High",
@@ -24766,18 +24670,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt2660888/",
         "poster_url": "https://image.tmdb.org/t/p/w500/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg"
-    },
-    {
-        "title": "Pitch Black",
-        "year": 2000,
-        "genres": "Thriller, Sci-Fi, Action",
-        "raw_score": 7.0,
-        "weighted_score": 6.999346897951872,
-        "votes": 267602,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0134847/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/3AnlxZ5CZnhKKzjgFyY6EHxmOyl.jpg"
     },
     {
         "title": "Old School",
@@ -27994,6 +27886,18 @@
         "region": "International / Global Catalog",
         "imdb_url": "https://www.imdb.com/title/tt37578538/",
         "poster_url": "https://image.tmdb.org/t/p/w500/zJSceCJMF7C6AtdRycZjNjavCT.jpg"
+    },
+    {
+        "title": "Detective Conan: The Bride of Halloween",
+        "year": 2022,
+        "genres": "Animation, Action, Crime, Mystery",
+        "raw_score": 6.9,
+        "weighted_score": 6.851202509585221,
+        "votes": 2519,
+        "platform": "Netflix",
+        "region": "Japanese Cinema / Anime",
+        "imdb_url": "https://www.imdb.com/title/tt19770970/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/zfsLhI6yAHH9pdhY6EConmUCumX.jpg"
     },
     {
         "title": "The Devil Is Busy",
@@ -31272,6 +31176,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/uHpHzbHLSsVmAuuGuQSpyVDZmDc.jpg"
     },
     {
+        "title": "Hillbilly Elegy",
+        "year": 2020,
+        "genres": "Drama",
+        "raw_score": 6.7,
+        "weighted_score": 6.698886538247412,
+        "votes": 62517,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt6772802/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/aA0D6DKIfLtXYNy94Qq2IW5NiGR.jpg"
+    },
+    {
         "title": "To the Bone",
         "year": 2017,
         "genres": "Drama",
@@ -33528,18 +33444,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/a4P8PD9kvN0IZnDzsyurVs2WaJX.jpg"
     },
     {
-        "title": "Joy Ride",
-        "year": 2001,
-        "genres": "Mystery, Thriller, Drama",
-        "raw_score": 6.6,
-        "weighted_score": 6.599596899581926,
-        "votes": 86477,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0206314/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/1LVGjf1QWgkNNPQssZtuT1GYKoP.jpg"
-    },
-    {
         "title": "The Harder They Fall",
         "year": 2021,
         "genres": "Western",
@@ -33550,18 +33454,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt10696784/",
         "poster_url": "https://image.tmdb.org/t/p/w500/su9WzL7lwUZPhjH6eZByAYFx2US.jpg"
-    },
-    {
-        "title": "Fear Street: 1666",
-        "year": 2021,
-        "genres": "Mystery, Horror",
-        "raw_score": 6.6,
-        "weighted_score": 6.59955631053192,
-        "votes": 78534,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt9701942/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/rmEPtz3Ufzol2VWUAZYzOFaBio3.jpg"
     },
     {
         "title": "Woman of the Hour",
@@ -33658,18 +33550,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt22740896/",
         "poster_url": "https://image.tmdb.org/t/p/w500/peG6482ALJQ9Tbvv2P38BquVk0f.jpg"
-    },
-    {
-        "title": "It's What's Inside",
-        "year": 2024,
-        "genres": "Comedy, Mystery, Sci-Fi",
-        "raw_score": 6.6,
-        "weighted_score": 6.599377334993774,
-        "votes": 55860,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt14577874/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/6jzwaLoDurD6Jn2ILb42nFcn3xq.jpg"
     },
     {
         "title": "Fatherhood",
@@ -35280,6 +35160,30 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/aBw8zYuAljVM1FeK5bZKITPH8ZD.jpg"
     },
     {
+        "title": "Money Monster",
+        "year": 2016,
+        "genres": "Thriller, Drama",
+        "raw_score": 6.5,
+        "weighted_score": 6.500000000000001,
+        "votes": 113536,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt2241351/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/DlgdAkAKirD01R1mBejhFjS6nQ.jpg"
+    },
+    {
+        "title": "Set It Up",
+        "year": 2018,
+        "genres": "Romance, Comedy",
+        "raw_score": 6.5,
+        "weighted_score": 6.500000000000001,
+        "votes": 79219,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt5304992/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/7omfwqiiMld9EnUps3Uk9YZLy6g.jpg"
+    },
+    {
         "title": "A Friend, a Murderer",
         "year": 2026,
         "genres": "Documentary, Crime (Series)",
@@ -35604,18 +35508,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg"
     },
     {
-        "title": "Smile",
-        "year": 2022,
-        "genres": "Horror, Mystery",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 256282,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt15474916/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg"
-    },
-    {
         "title": "IT Chapter Two",
         "year": 2019,
         "genres": "Horror, Thriller, Drama",
@@ -35626,6 +35518,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt7349950/",
         "poster_url": "https://image.tmdb.org/t/p/w500/zfE0R94v1E8cuKAerbskfD3VfUt.jpg"
+    },
+    {
+        "title": "Smile",
+        "year": 2022,
+        "genres": "Horror, Mystery",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 256282,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt15474916/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg"
     },
     {
         "title": "The Hangover Part II",
@@ -35676,18 +35580,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg"
     },
     {
-        "title": "Annabelle: Creation",
-        "year": 2017,
-        "genres": "Horror",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 175546,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt5140878/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/tb86j8jVCVsdZnzf8I6cIi65IeM.jpg"
-    },
-    {
         "title": "Abigail",
         "year": 2024,
         "genres": "Horror, Thriller, Comedy",
@@ -35698,6 +35590,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt27489557/",
         "poster_url": "https://image.tmdb.org/t/p/w500/5gKKSoD3iezjoL7YqZONjmyAiRA.jpg"
+    },
+    {
+        "title": "Annabelle: Creation",
+        "year": 2017,
+        "genres": "Horror",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 175546,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt5140878/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/tb86j8jVCVsdZnzf8I6cIi65IeM.jpg"
     },
     {
         "title": "Pokémon Detective Pikachu",
@@ -35760,18 +35664,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/zHE9yRURvA7DyhYtQxkGTfE1Ywi.jpg"
     },
     {
-        "title": "I'm Thinking of Ending Things",
-        "year": 2020,
-        "genres": "Mystery, Thriller, Drama",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 113418,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt7939766/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/5ynWWapdl45hJXUh0KIevxSG9JQ.jpg"
-    },
-    {
         "title": "Cellular",
         "year": 2004,
         "genres": "Action, Thriller, Drama, Crime",
@@ -35796,6 +35688,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/6Vl5t0d6g37Se20VjQ8EFdbb7dG.jpg"
     },
     {
+        "title": "I'm Thinking of Ending Things",
+        "year": 2020,
+        "genres": "Mystery, Thriller, Drama",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 113418,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt7939766/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/5ynWWapdl45hJXUh0KIevxSG9JQ.jpg"
+    },
+    {
         "title": "Gerald's Game",
         "year": 2017,
         "genres": "Horror, Thriller",
@@ -35806,30 +35710,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt3748172/",
         "poster_url": "https://image.tmdb.org/t/p/w500/32dippiypDdaKv7XFEfUlQ7kPup.jpg"
-    },
-    {
-        "title": "The Shadow Strays",
-        "year": 2024,
-        "genres": "Action, Crime, Thriller",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 11811,
-        "platform": "Netflix",
-        "region": "International / Global Catalog",
-        "imdb_url": "https://www.imdb.com/title/tt28349451/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/7UYeDUzFIscGVr0mo7isvnrVYvO.jpg"
-    },
-    {
-        "title": "Heist",
-        "year": 2001,
-        "genres": "Action, Crime, Drama, Thriller",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 44666,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0252503/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/xrwwSXFeW35wYsnobreXbGxHwUC.jpg"
     },
     {
         "title": "Back to the Outback",
@@ -35844,6 +35724,30 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/jbAUTO7qFN8XFG2LM3bz30vzGFJ.jpg"
     },
     {
+        "title": "Heist",
+        "year": 2001,
+        "genres": "Action, Crime, Drama, Thriller",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 44666,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0252503/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/xrwwSXFeW35wYsnobreXbGxHwUC.jpg"
+    },
+    {
+        "title": "The Shadow Strays",
+        "year": 2024,
+        "genres": "Action, Crime, Thriller",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 11811,
+        "platform": "Netflix",
+        "region": "International / Global Catalog",
+        "imdb_url": "https://www.imdb.com/title/tt28349451/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/7UYeDUzFIscGVr0mo7isvnrVYvO.jpg"
+    },
+    {
         "title": "Life As We Know It",
         "year": 2010,
         "genres": "Comedy, Romance, Drama",
@@ -35856,16 +35760,28 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/zLzS2aOqKsS0QvEaY6SfBw4VBqh.jpg"
     },
     {
-        "title": "Fractured",
-        "year": 2019,
-        "genres": "Thriller, Drama",
+        "title": "Unlocked",
+        "year": 2023,
+        "genres": "Thriller, Crime, Mystery",
         "raw_score": 6.5,
         "weighted_score": 6.5,
-        "votes": 118923,
+        "votes": 14966,
+        "platform": "Netflix",
+        "region": "Korean Cinema / K-Film",
+        "imdb_url": "https://www.imdb.com/title/tt26160190/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/yW43JgoYPnSois2V0bIpFQFuDWl.jpg"
+    },
+    {
+        "title": "Maestro",
+        "year": 2023,
+        "genres": "Drama, Romance, Music",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 70626,
         "platform": "Netflix",
         "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt4332232/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/paZNRffT3kUckuRFKbeDBuX1YcZ.jpg"
+        "imdb_url": "https://www.imdb.com/title/tt5535276/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/kxj7rMco6RNYsVcNwuGAIlfWu64.jpg"
     },
     {
         "title": "Out of the Clear Blue Sky",
@@ -35974,18 +35890,6 @@
         "region": "Spanish / Latin Cinema",
         "imdb_url": "https://www.imdb.com/title/tt13353486/",
         "poster_url": "https://image.tmdb.org/t/p/w500/nI5XuD0Il8LgsSyPvXESdafAtaD.jpg"
-    },
-    {
-        "title": "Unlocked",
-        "year": 2023,
-        "genres": "Thriller, Crime, Mystery",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 14966,
-        "platform": "Netflix",
-        "region": "Korean Cinema / K-Film",
-        "imdb_url": "https://www.imdb.com/title/tt26160190/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/yW43JgoYPnSois2V0bIpFQFuDWl.jpg"
     },
     {
         "title": "It's a Mad, Mad, Mad World",
@@ -36372,6 +36276,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/lHZ4xqGQlmyiFTOVtwnNpTcZgkd.jpg"
     },
     {
+        "title": "Sasaki and Peeps",
+        "year": 2024,
+        "genres": "Animation, Comedy, Sci-Fi & Fantasy (Series)",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 835,
+        "platform": "Netflix",
+        "region": "Japanese Cinema / Anime",
+        "imdb_url": "https://www.imdb.com/title/tt27524116/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/kVp4PsyB8V839mGQjkn6kevBwKV.jpg"
+    },
+    {
         "title": "Lost You Forever",
         "year": 2023,
         "genres": "Drama, Action & Adventure, Sci-Fi & Fantasy (Series)",
@@ -36394,18 +36310,6 @@
         "region": "Spanish / Latin Cinema",
         "imdb_url": "https://www.imdb.com/title/tt12540080/",
         "poster_url": "https://image.tmdb.org/t/p/w500/uxFNAo2A6ZRcgNASLk02hJUbybn.jpg"
-    },
-    {
-        "title": "Sasaki and Peeps",
-        "year": 2024,
-        "genres": "Animation, Comedy, Sci-Fi & Fantasy (Series)",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 835,
-        "platform": "Netflix",
-        "region": "Japanese Cinema / Anime",
-        "imdb_url": "https://www.imdb.com/title/tt27524116/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/kVp4PsyB8V839mGQjkn6kevBwKV.jpg"
     },
     {
         "title": "The Watcher",
@@ -36768,18 +36672,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/8wh9WzTKo5pJw3EgHYWA60W7Kbl.jpg"
     },
     {
-        "title": "And Starring Pancho Villa as Himself",
-        "year": 2003,
-        "genres": "Drama, History, War, Western, TV Movie",
-        "raw_score": 6.5,
-        "weighted_score": 6.5,
-        "votes": 3932,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0337824/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/aPXm56o3tEQdk0QTR6sZzmyw4f5.jpg"
-    },
-    {
         "title": "Everyday People",
         "year": 2004,
         "genres": "Drama, TV Movie",
@@ -36790,6 +36682,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt0365020/",
         "poster_url": "https://image.tmdb.org/t/p/w500/cIqt9Wy2EpyJI6sBlDQ4lZmFlje.jpg"
+    },
+    {
+        "title": "And Starring Pancho Villa as Himself",
+        "year": 2003,
+        "genres": "Drama, History, War, Western, TV Movie",
+        "raw_score": 6.5,
+        "weighted_score": 6.5,
+        "votes": 3932,
+        "platform": "HBO",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0337824/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/aPXm56o3tEQdk0QTR6sZzmyw4f5.jpg"
     },
     {
         "title": "Line of Fire",
@@ -37104,18 +37008,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/1go2A3gdQjaMuHWquybgoJlQRcX.jpg"
     },
     {
-        "title": "My Father's Dragon",
-        "year": 2022,
-        "genres": "Animation, Adventure, Family, Fantasy, Comedy",
-        "raw_score": 6.5,
-        "weighted_score": 6.499999999999999,
-        "votes": 4376,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt9288748/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/6hgEe1w0An5fKi3ZqIUBwOyIN2y.jpg"
-    },
-    {
         "title": "Lovesick",
         "year": 2026,
         "genres": "Drama (Series)",
@@ -37150,18 +37042,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt13064902/",
         "poster_url": "https://image.tmdb.org/t/p/w500/6fM34tcGFp3A0csyxJJomknZB4b.jpg"
-    },
-    {
-        "title": "The Perfect Couple",
-        "year": 2024,
-        "genres": "Drama, Mystery, Crime (Series)",
-        "raw_score": 6.5,
-        "weighted_score": 6.499999999999999,
-        "votes": 75086,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt11514868/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/weyR73iYr1lWg17Q2r4sc7aEr2p.jpg"
     },
     {
         "title": "Last Christmas",
@@ -38568,16 +38448,28 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/5RbyHIVydD3Krmec1LlUV7rRjet.jpg"
     },
     {
-        "title": "Black and Blue",
-        "year": 2019,
-        "genres": "Action, Thriller, Crime",
+        "title": "Risen",
+        "year": 2016,
+        "genres": "Action, Adventure, Drama, History, Mystery",
         "raw_score": 6.4,
-        "weighted_score": 6.4011305639899225,
-        "votes": 30608,
+        "weighted_score": 6.4010151106470605,
+        "votes": 34129,
         "platform": "Netflix",
         "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt7390646/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/m2Te3fGkYo4NcifsxEJBSTTklBc.jpg"
+        "imdb_url": "https://www.imdb.com/title/tt3231054/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/6hGh4z503k8wA8mLlmvwhTSGja.jpg"
+    },
+    {
+        "title": "The Protector",
+        "year": 2018,
+        "genres": "Action & Adventure, Sci-Fi & Fantasy (Series)",
+        "raw_score": 6.4,
+        "weighted_score": 6.400906313118235,
+        "votes": 38268,
+        "platform": "Netflix",
+        "region": "International / Global Catalog",
+        "imdb_url": "https://www.imdb.com/title/tt7668518/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/xoN4wJRzeaWBfuQDYPngJgN6y9t.jpg"
     },
     {
         "title": "The Angry Birds Movie 2",
@@ -38602,18 +38494,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt16304446/",
         "poster_url": "https://image.tmdb.org/t/p/w500/btExhxzdUZoQagLaYyXgT4KgT2e.jpg"
-    },
-    {
-        "title": "His House",
-        "year": 2020,
-        "genres": "Horror, Drama",
-        "raw_score": 6.4,
-        "weighted_score": 6.400610543209016,
-        "votes": 56976,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt8508734/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/s6XxJEe4ovVTMgmGmKeO87OFANU.jpg"
     },
     {
         "title": "The Little Rascals",
@@ -40596,6 +40476,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/48scEvAG0H4PBWTt86sJeazExpN.jpg"
     },
     {
+        "title": "Furies",
+        "year": 2024,
+        "genres": "Action & Adventure, Crime (Series)",
+        "raw_score": 6.3,
+        "weighted_score": 6.313814880599961,
+        "votes": 4717,
+        "platform": "Netflix",
+        "region": "French / European Cinema",
+        "imdb_url": "https://www.imdb.com/title/tt11384300/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/8sHKc6kNKjdhvHBP2c5zoSS16v5.jpg"
+    },
+    {
         "title": "Intelligence",
         "year": 2020,
         "genres": "Comedy (Series)",
@@ -40860,18 +40752,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/nZcufEuqZqNYMx6mNjlh2rmjDqx.jpg"
     },
     {
-        "title": "Angus, Thongs and Perfect Snogging",
-        "year": 2008,
-        "genres": "Comedy, Drama, Family, Romance",
-        "raw_score": 6.3,
-        "weighted_score": 6.302139233543182,
-        "votes": 32372,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0963743/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/3WLMr49X84qGiFn1pkCyhS5SEBZ.jpg"
-    },
-    {
         "title": "Incantation",
         "year": 2022,
         "genres": "Horror",
@@ -41016,6 +40896,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/hwNMJgbiUUvPCxsnADjbV9ysM5j.jpg"
     },
     {
+        "title": "Love Hard",
+        "year": 2021,
+        "genres": "Comedy, Romance",
+        "raw_score": 6.3,
+        "weighted_score": 6.300987710064765,
+        "votes": 70521,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt10752004/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/issJnV3iSZCMxUHXJPnqC56d7PE.jpg"
+    },
+    {
         "title": "Spectral",
         "year": 2016,
         "genres": "Sci-Fi, Thriller, Action",
@@ -41026,6 +40918,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt2106651/",
         "poster_url": "https://image.tmdb.org/t/p/w500/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg"
+    },
+    {
+        "title": "Kate",
+        "year": 2021,
+        "genres": "Action, Thriller",
+        "raw_score": 6.3,
+        "weighted_score": 6.300886861776258,
+        "votes": 78580,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt7737528/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/uJgdT1boTSP0dDIjdTgGleg71l4.jpg"
     },
     {
         "title": "Ninja Assassin",
@@ -42234,18 +42138,6 @@
         "raw_score": 6.2,
         "weighted_score": 6.23174123337364,
         "votes": 2958,
-        "platform": "Netflix",
-        "region": "Japanese Cinema / Anime",
-        "imdb_url": "https://www.imdb.com/title/tt28279848/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg"
-    },
-    {
-        "title": "Suicide Squad Isekai",
-        "year": 2024,
-        "genres": "Animation, Action & Adventure, Sci-Fi & Fantasy (Series)",
-        "raw_score": 6.2,
-        "weighted_score": 6.23174123337364,
-        "votes": 2958,
         "platform": "HBO",
         "region": "Japanese Cinema / Anime",
         "imdb_url": "https://www.imdb.com/title/tt28279848/",
@@ -42396,6 +42288,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/47EblKlcEQ4lHdTVnay4P1d6thf.jpg"
     },
     {
+        "title": "Supersex",
+        "year": 2024,
+        "genres": "Drama (Series)",
+        "raw_score": 6.2,
+        "weighted_score": 6.218203883495146,
+        "votes": 5418,
+        "platform": "Netflix",
+        "region": "International / Global Catalog",
+        "imdb_url": "https://www.imdb.com/title/tt22325774/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/9tSS4VeR5lYzny2c6Fj6lgYszRP.jpg"
+    },
+    {
         "title": "Hero Mask",
         "year": 2018,
         "genres": "Animation, Action & Adventure, Mystery, Sci-Fi & Fantasy (Series)",
@@ -42454,6 +42358,18 @@
         "region": "Chinese Cinema (Mandarin)",
         "imdb_url": "https://www.imdb.com/title/tt28131433/",
         "poster_url": "https://image.tmdb.org/t/p/w500/fUCFEGFlMIFet9ja72JDAeG1he8.jpg"
+    },
+    {
+        "title": "The Tailor",
+        "year": 2023,
+        "genres": "Drama, Mystery (Series)",
+        "raw_score": 6.2,
+        "weighted_score": 6.213090637077672,
+        "votes": 7671,
+        "platform": "Netflix",
+        "region": "International / Global Catalog",
+        "imdb_url": "https://www.imdb.com/title/tt15473010/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/a3SYikJGnXNZu3vjnHiRjiAxLyN.jpg"
     },
     {
         "title": "The Magic Faraway Tree",
@@ -42876,16 +42792,16 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/hwRdDFIhaEmpRgoki805YvyyjZf.jpg"
     },
     {
-        "title": "Taking Lives",
-        "year": 2004,
-        "genres": "Thriller",
+        "title": "The Five-Year Engagement",
+        "year": 2012,
+        "genres": "Comedy, Drama, Romance",
         "raw_score": 6.2,
-        "weighted_score": 6.2010190316288005,
-        "votes": 102689,
+        "weighted_score": 6.200984159715063,
+        "votes": 106340,
         "platform": "Netflix",
         "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0364045/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/zeFGOS1kj0CxuZjGhtK3WlMCYsa.jpg"
+        "imdb_url": "https://www.imdb.com/title/tt1195478/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/4Bj6pw3ZCo1f2DXP4k7AUDwMTFX.jpg"
     },
     {
         "title": "Materialists",
@@ -43029,7 +42945,7 @@
         "platform": "Netflix",
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt0471042/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/jQrroNwP8hbFiUlNMs20emauwPE.jpg"
+        "poster_url": "https://image.tmdb.org/t/p/w500/adONHLXyoDtguDDVmgdEua63Ne0.jpg"
     },
     {
         "title": "The Conjuring: The Devil Made Me Do It",
@@ -44196,18 +44112,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/7uVdqyf7xiHeGjxhnRTKjGnO0Gm.jpg"
     },
     {
-        "title": "Blood Red Sky",
-        "year": 2021,
-        "genres": "Horror, Thriller, Action",
-        "raw_score": 6.1,
-        "weighted_score": 6.10223763705527,
-        "votes": 62216,
-        "platform": "Netflix",
-        "region": "German / European Cinema",
-        "imdb_url": "https://www.imdb.com/title/tt6402468/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/v7aOJKI5vxCHotHvN8O7SR6SpP6.jpg"
-    },
-    {
         "title": "Drop",
         "year": 2025,
         "genres": "Mystery, Thriller",
@@ -45106,6 +45010,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt14873528/",
         "poster_url": "https://image.tmdb.org/t/p/w500/jDmYFsFy2MwAmPmKB1cuUGa7XqK.jpg"
+    },
+    {
+        "title": "JDM Legends",
+        "year": 2018,
+        "genres": "Reality TV",
+        "raw_score": 7.4,
+        "weighted_score": 6.068,
+        "votes": 50,
+        "platform": "HBO",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt8358972/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/zoJJe4PRIhrmQNLmxXvJrfFACLg.jpg"
     },
     {
         "title": "One Night Stand",
@@ -47160,6 +47076,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/epGF8vv3caKLm6X8PKbD5xirFLa.jpg"
     },
     {
+        "title": "The Crush",
+        "year": 1993,
+        "genres": "Thriller, Drama",
+        "raw_score": 5.9,
+        "weighted_score": 5.908187453701899,
+        "votes": 25299,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0106627/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/4B0eHFjUYYZlkE1fthC29KVC4CS.jpg"
+    },
+    {
         "title": "Sumala",
         "year": 2024,
         "genres": "Horror, Thriller",
@@ -47868,18 +47796,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/rKA1VRobH4qsD7k9J1icyFV1nDR.jpg"
     },
     {
-        "title": "Street Outlaws: No Prep Kings",
-        "year": 2018,
-        "genres": "Reality TV",
-        "raw_score": 7.2,
-        "weighted_score": 5.904,
-        "votes": 39,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt20124296/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/mvOmQOckxJJ6OrKRl82l4HOL3ub.jpg"
-    },
-    {
         "title": "Texas Metal",
         "year": 2017,
         "genres": "Reality TV, Documentary",
@@ -47890,6 +47806,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt7614908/",
         "poster_url": "https://image.tmdb.org/t/p/w500/alg0sEARpm0QODOdNDi2RP9Sm2V.jpg"
+    },
+    {
+        "title": "Street Outlaws: No Prep Kings",
+        "year": 2018,
+        "genres": "Reality TV",
+        "raw_score": 7.2,
+        "weighted_score": 5.904,
+        "votes": 39,
+        "platform": "HBO",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt20124296/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/mvOmQOckxJJ6OrKRl82l4HOL3ub.jpg"
     },
     {
         "title": "Diabolical",
@@ -48214,6 +48142,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt1386697/",
         "poster_url": "https://image.tmdb.org/t/p/w500/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg"
+    },
+    {
+        "title": "The Rose of Versailles",
+        "year": 2025,
+        "genres": "Animation, Romance, Drama, History",
+        "raw_score": 5.7,
+        "weighted_score": 5.899572344975054,
+        "votes": 1053,
+        "platform": "Netflix",
+        "region": "Japanese Cinema / Anime",
+        "imdb_url": "https://www.imdb.com/title/tt21996220/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/vsidzuUbJPvYevMT48wfpvgqzHd.jpg"
     },
     {
         "title": "Maledictions",
@@ -49056,6 +48996,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/nzbwTwSo8aKuvAytaPG6s0xGVE8.jpg"
     },
     {
+        "title": "Short Circuit 2",
+        "year": 1988,
+        "genres": "Comedy, Family, Sci-Fi, Drama",
+        "raw_score": 5.8,
+        "weighted_score": 5.8084412899669235,
+        "votes": 28674,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0096101/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/vXzkNsPEA59EON5PMVXsURe8o67.jpg"
+    },
+    {
         "title": "Teen Titans Go!",
         "year": 2013,
         "genres": "Animation, Action & Adventure, Comedy, Family, Sci-Fi & Fantasy (Series)",
@@ -49170,7 +49122,7 @@
         "raw_score": 5.8,
         "weighted_score": 5.804178890632462,
         "votes": 58278,
-        "platform": "HBO",
+        "platform": "Netflix",
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt28443655/",
         "poster_url": "https://image.tmdb.org/t/p/w500/xWlF2i51zUq7BUq4iJte1g9NyIM.jpg"
@@ -50088,18 +50040,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/8dJYUux9n1WGvKRQG6DWoFWgLFq.jpg"
     },
     {
-        "title": "The Face Doctors",
-        "year": 2024,
-        "genres": "Documentary (Series)",
-        "raw_score": 7.0,
-        "weighted_score": 5.739999999999999,
-        "votes": 31,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt32495765/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/zt4oFvqHdPvqvDzS0pGDHJReRc3.jpg"
-    },
-    {
         "title": "Selena + Restaurant",
         "year": 2024,
         "genres": "Reality TV",
@@ -50134,18 +50074,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt31530857/",
         "poster_url": "https://image.tmdb.org/t/p/w500/uRnEhTIIpn29DeFf8PgoFGdkWxu.jpg"
-    },
-    {
-        "title": "Say Yes To The Dress with Tan France",
-        "year": 2023,
-        "genres": "Reality TV",
-        "raw_score": 7.0,
-        "weighted_score": 5.739999999999999,
-        "votes": 61,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt28760113/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/97sX0peE3JnxLGZwEe7ai8YoI2Y.jpg"
     },
     {
         "title": "Black and Missing",
@@ -50496,18 +50424,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/6HTpeTo7oW1UaHY5SziVUdh0u9H.jpg"
     },
     {
-        "title": "Nowhere to Run",
-        "year": 1993,
-        "genres": "Action, Crime, Drama, Thriller",
-        "raw_score": 5.7,
-        "weighted_score": 5.7095221901037245,
-        "votes": 29055,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt0107711/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/c8ADJ1emBBokgXkzmPCl5mIZBKy.jpg"
-    },
-    {
         "title": "Family Switch",
         "year": 2023,
         "genres": "Comedy, Fantasy, Family",
@@ -50530,18 +50446,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt32278481/",
         "poster_url": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg"
-    },
-    {
-        "title": "YES DAY",
-        "year": 2021,
-        "genres": "Family, Comedy",
-        "raw_score": 5.7,
-        "weighted_score": 5.707635461263669,
-        "votes": 36321,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt8521876/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/rejrD9ovTHJbfmpLM0mbEliEPV6.jpg"
     },
     {
         "title": "Cry Macho",
@@ -50652,18 +50556,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/vnRthEZz16Q9VWcP5homkHxyHoy.jpg"
     },
     {
-        "title": "Stowaway",
-        "year": 2021,
-        "genres": "Sci-Fi, Drama, Thriller",
-        "raw_score": 5.7,
-        "weighted_score": 5.704795013186286,
-        "votes": 58044,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt9203694/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg"
-    },
-    {
         "title": "Atlas",
         "year": 2024,
         "genres": "Sci-Fi, Action",
@@ -50722,18 +50614,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt6111574/",
         "poster_url": "https://image.tmdb.org/t/p/w500/wcrjc1uwQaqoqtqi67Su4VCOYo0.jpg"
-    },
-    {
-        "title": "The Midnight Sky",
-        "year": 2020,
-        "genres": "Sci-Fi, Drama",
-        "raw_score": 5.7,
-        "weighted_score": 5.70290390159922,
-        "votes": 96072,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt10539608/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/l8lXesOLXKS0VYjzWNZN6gDxv2F.jpg"
     },
     {
         "title": "The Mimic",
@@ -51022,18 +50902,6 @@
         "region": "Spanish / Latin Cinema",
         "imdb_url": "https://www.imdb.com/title/tt37504309/",
         "poster_url": "https://image.tmdb.org/t/p/w500/30eSqR2XPGz53eGElt6YAvH7cPX.jpg"
-    },
-    {
-        "title": "Fullmetal Alchemist: The Final Alchemy",
-        "year": 2022,
-        "genres": "Action, Adventure, Fantasy",
-        "raw_score": 5.5,
-        "weighted_score": 5.663704396632367,
-        "votes": 1788,
-        "platform": "Netflix",
-        "region": "Japanese Cinema / Anime",
-        "imdb_url": "https://www.imdb.com/title/tt18671660/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/AeyiuQUUs78bPkz18FY3AzNFF8b.jpg"
     },
     {
         "title": "Meet the Khumalos",
@@ -51362,14 +51230,14 @@
     {
         "title": "Mechamato",
         "year": 2021,
-        "genres": "Kids, Animation, Action & Adventure, Comedy, Family, Sci-Fi & Fantasy (Series)",
+        "genres": "Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy (Series)",
         "raw_score": 6.9,
         "weighted_score": 5.658,
         "votes": 204,
         "platform": "HBO",
         "region": "International / Global Catalog",
         "imdb_url": "https://www.imdb.com/title/tt24215446/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/1rkM4tLoNKC33sLVyAWgogZGo3B.jpg"
+        "poster_url": "https://image.tmdb.org/t/p/w500/jagT7HipKPJ09alDcQgyiNYqUpS.jpg"
     },
     {
         "title": "Level Playing Field",
@@ -51670,6 +51538,18 @@
         "region": "Spanish / Latin Cinema",
         "imdb_url": "https://www.imdb.com/title/tt38734636/",
         "poster_url": "https://image.tmdb.org/t/p/w500/vWBtcjETIUd45OoIULEqc6qZxM7.jpg"
+    },
+    {
+        "title": "The Knight Before Christmas",
+        "year": 2019,
+        "genres": "Comedy, Romance",
+        "raw_score": 5.6,
+        "weighted_score": 5.6134632645210925,
+        "votes": 23047,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt10060094/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/ivymBQYzYqZoLhvgYg77gSzXKsA.jpg"
     },
     {
         "title": "The Kitchen",
@@ -52692,18 +52572,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg"
     },
     {
-        "title": "Spellbound",
-        "year": 2024,
-        "genres": "Animation, Fantasy, Family, Adventure, Comedy",
-        "raw_score": 5.5,
-        "weighted_score": 5.5352006436689125,
-        "votes": 9593,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt7215232/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/4dSrwXJNKtMtlkwJPgZMkjjuHvD.jpg"
-    },
-    {
         "title": "Why Did I Get Married Again?",
         "year": 2026,
         "genres": "Comedy, Romance, Drama",
@@ -52738,18 +52606,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt26896414/",
         "poster_url": "https://image.tmdb.org/t/p/w500/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg"
-    },
-    {
-        "title": "The Princess Switch: Switched Again",
-        "year": 2020,
-        "genres": "Family, Romance, Comedy, TV Movie",
-        "raw_score": 5.5,
-        "weighted_score": 5.521868166198064,
-        "votes": 15655,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt11199410/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/4vOmeimnVCdojwvc4icyeYUCydJ.jpg"
     },
     {
         "title": "Aztec Batman: Clash of Empires",
@@ -53470,18 +53326,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt27229094/",
         "poster_url": "https://image.tmdb.org/t/p/w500/1xxOop0mWgDSlMcHdjW4GWY6dGQ.jpg"
-    },
-    {
-        "title": "Bollywed",
-        "year": 2023,
-        "genres": "Documentary (Series)",
-        "raw_score": 6.7,
-        "weighted_score": 5.494,
-        "votes": 197,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt20918830/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/12GdBAjgIcsbU0LjB0bPg1qbGF.jpg"
     },
     {
         "title": "Body Cam EMT",
@@ -54216,6 +54060,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/9guP3em34mUeJ3WGykNOoh3iDYu.jpg"
     },
     {
+        "title": "Janeane Garofalo: HBO Comedy Half-Hour",
+        "year": 1995,
+        "genres": "Comedy",
+        "raw_score": 6.6,
+        "weighted_score": 5.411999999999999,
+        "votes": 68,
+        "platform": "HBO",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0894111/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/fxxEGL2LahuPMU0Jr2ZrdNTLPWA.jpg"
+    },
+    {
         "title": "Totally '90s House",
         "year": 2026,
         "genres": "Reality TV, Documentary",
@@ -54360,18 +54216,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/e1UUeD7dsm7ALPembyjQ0zPayNY.jpg"
     },
     {
-        "title": "Beachfront Bargain Hunt",
-        "year": 2013,
-        "genres": "Reality TV, Family",
-        "raw_score": 6.6,
-        "weighted_score": 5.411999999999999,
-        "votes": 157,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt3672590/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/mhZ4wtRwmGFiNl8jc01OUEiyQll.jpg"
-    },
-    {
         "title": "Caribbean Life",
         "year": 2014,
         "genres": "Reality TV",
@@ -54384,16 +54228,16 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/FGYqJi6HLgQ46JOsJkXrhABrrf.jpg"
     },
     {
-        "title": "Border Control: Spain",
-        "year": 2016,
-        "genres": "Reality TV, Crime, Documentary",
+        "title": "Beachfront Bargain Hunt",
+        "year": 2013,
+        "genres": "Reality TV, Family",
         "raw_score": 6.6,
         "weighted_score": 5.411999999999999,
-        "votes": 43,
+        "votes": 157,
         "platform": "HBO",
-        "region": "Spanish / Latin Cinema",
-        "imdb_url": "https://www.imdb.com/title/tt8006874/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/AmREkDMxNsn7PgVfhm3D7aw7jvR.jpg"
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt3672590/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/mhZ4wtRwmGFiNl8jc01OUEiyQll.jpg"
     },
     {
         "title": "Hawaii Life",
@@ -54406,6 +54250,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt2746736/",
         "poster_url": "https://image.tmdb.org/t/p/w500/hinvPQ93S1xzX1bCawnypIzeWOQ.jpg"
+    },
+    {
+        "title": "Border Control: Spain",
+        "year": 2016,
+        "genres": "Reality TV, Crime, Documentary",
+        "raw_score": 6.6,
+        "weighted_score": 5.411999999999999,
+        "votes": 43,
+        "platform": "HBO",
+        "region": "Spanish / Latin Cinema",
+        "imdb_url": "https://www.imdb.com/title/tt8006874/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/AmREkDMxNsn7PgVfhm3D7aw7jvR.jpg"
     },
     {
         "title": "What Men Want",
@@ -54672,18 +54528,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/d3T9jjdLjnhMzuFvmWImlVKiIrv.jpg"
     },
     {
-        "title": "Old Guy",
-        "year": 2024,
-        "genres": "Action, Comedy, Crime",
-        "raw_score": 5.3,
-        "weighted_score": 5.355836213772932,
-        "votes": 7172,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt26442053/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/mr46kEBqDreAeZyDxD1ZtJhLyON.jpg"
-    },
-    {
         "title": "The Elixir",
         "year": 2025,
         "genres": "Horror",
@@ -54838,18 +54682,6 @@
         "region": "Spanish / Latin Cinema",
         "imdb_url": "https://www.imdb.com/title/tt36150990/",
         "poster_url": "https://image.tmdb.org/t/p/w500/eB8dHvXrC9ZkSRtpQsINNjyqjHj.jpg"
-    },
-    {
-        "title": "StoryBots: Answer Time",
-        "year": 2022,
-        "genres": "Kids, Animation (Series)",
-        "raw_score": 6.5,
-        "weighted_score": 5.33,
-        "votes": 255,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt22097692/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/ccMq0WNCvgq1GitFrBRbJ3BTzet.jpg"
     },
     {
         "title": "Love Like a K-Drama",
@@ -55128,18 +54960,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/wfeprddkU7r5vyYkfhUA0e5jwUw.jpg"
     },
     {
-        "title": "House Hunters Renovation",
-        "year": 2012,
-        "genres": "Reality TV",
-        "raw_score": 6.5,
-        "weighted_score": 5.33,
-        "votes": 286,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt3519870/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/sYAYicgwcz9Ei1nnZeKX7gl85Om.jpg"
-    },
-    {
         "title": "My 600-lb Life: Where Are They Now?",
         "year": 2015,
         "genres": "Reality TV",
@@ -55281,7 +55101,7 @@
         "platform": "Netflix",
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt4799050/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/i66xbL1C6FEWDm2KoX11DHmP4Rz.jpg"
+        "poster_url": "https://image.tmdb.org/t/p/w500/ttC00xcQ5UIO04kU8y0h5OAIYYJ.jpg"
     },
     {
         "title": "The Curse of La Llorona",
@@ -55294,18 +55114,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt4913966/",
         "poster_url": "https://image.tmdb.org/t/p/w500/hETrPpoKs6BwoilK64YJ7Z5GcRT.jpg"
-    },
-    {
-        "title": "Hubie Halloween",
-        "year": 2020,
-        "genres": "Comedy, Mystery",
-        "raw_score": 5.3,
-        "weighted_score": 5.305846406547975,
-        "votes": 71489,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt10682266/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/dbhC6qRydXyRmpUdcl9bL9rARya.jpg"
     },
     {
         "title": "After",
@@ -58152,18 +57960,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/tvIpBg12IIA5Dr9Sjn38ygS1vQp.jpg"
     },
     {
-        "title": "The Ridiculous 6",
-        "year": 2015,
-        "genres": "Western, Comedy, Adventure",
-        "raw_score": 4.9,
-        "weighted_score": 4.9092879770454285,
-        "votes": 59943,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt2479478/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/kPc80jywR5Nm2KIQjkY5i4VXSx4.jpg"
-    },
-    {
         "title": "Crawlspace",
         "year": 2022,
         "genres": "Thriller, Crime, Horror",
@@ -58512,18 +58308,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/c7wMfUUNiJI638YfpfK0F4hR6L8.jpg"
     },
     {
-        "title": "Spooked Ireland",
-        "year": 2023,
-        "genres": "Reality TV, Documentary",
-        "raw_score": 5.9,
-        "weighted_score": 4.838,
-        "votes": 161,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt28454427/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/9QlBZavZbhMV9kfr3uTfhjakjkn.jpg"
-    },
-    {
         "title": "Game Theory with Bomani Jones",
         "year": 2022,
         "genres": "Comedy (Series)",
@@ -58630,6 +58414,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt31974129/",
         "poster_url": "https://image.tmdb.org/t/p/w500/yLkxfnWMeI2cT2iePD0G8E3l1Ov.jpg"
+    },
+    {
+        "title": "The Forest",
+        "year": 2016,
+        "genres": "Horror, Thriller, Mystery",
+        "raw_score": 4.8,
+        "weighted_score": 4.812210638647184,
+        "votes": 48378,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt3387542/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/1TohqCqMbaiuRLJPrPW0vnQP3lE.jpg"
     },
     {
         "title": "Sister Wives",
@@ -58774,18 +58570,6 @@
         "region": "International / Global Catalog",
         "imdb_url": "https://www.imdb.com/title/tt36009904/",
         "poster_url": "https://image.tmdb.org/t/p/w500/dPyw0j7oD7ihYCROgYFRpv8ywv1.jpg"
-    },
-    {
-        "title": "Victims of the Day",
-        "year": 2025,
-        "genres": "Drama, Crime, Thriller",
-        "raw_score": 5.8,
-        "weighted_score": 4.755999999999999,
-        "votes": 136,
-        "platform": "Netflix",
-        "region": "International / Global Catalog",
-        "imdb_url": "https://www.imdb.com/title/tt32090596/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/qoohRRRIH67NN7vORNeVDARr2SK.jpg"
     },
     {
         "title": "Mantra Warrior: The Legend of The Eight Moons",
@@ -59134,18 +58918,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt2109184/",
         "poster_url": "https://image.tmdb.org/t/p/w500/na5tAslm1kGNcft083AIXMTOsYR.jpg"
-    },
-    {
-        "title": "Woody Woodpecker Goes to Camp",
-        "year": 2024,
-        "genres": "Family, Comedy, Animation",
-        "raw_score": 4.5,
-        "weighted_score": 4.701438848920864,
-        "votes": 3125,
-        "platform": "Netflix",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt20221690/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/6hw6zvAsBSMyDxnk68XPpjZZyvz.jpg"
     },
     {
         "title": "Dangerous Game: The Legacy Murders",
@@ -59868,6 +59640,18 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/qkLDkyJPlsbs2MHRQmKYUZSuJ2H.jpg"
     },
     {
+        "title": "Nutty Professor II: The Klumps",
+        "year": 2000,
+        "genres": "Comedy, Sci-Fi",
+        "raw_score": 4.5,
+        "weighted_score": 4.5123027171429575,
+        "votes": 56548,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt0144528/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/v8gI95Eio7kAjixyqYHxNKmJTmm.jpg"
+    },
+    {
         "title": "Ouija",
         "year": 2014,
         "genres": "Horror",
@@ -60142,18 +59926,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt13025772/",
         "poster_url": "https://image.tmdb.org/t/p/w500/muiI5CXBKAFhVMLmPQBjILaGMkJ.jpg"
-    },
-    {
-        "title": "Extreme Love",
-        "year": 2018,
-        "genres": "Reality TV",
-        "raw_score": 5.5,
-        "weighted_score": 4.51,
-        "votes": 71,
-        "platform": "HBO",
-        "region": "Hollywood/Global English",
-        "imdb_url": "https://www.imdb.com/title/tt9170196/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/hPzz7GAlhdAteDJmDjeoRgOhQRb.jpg"
     },
     {
         "title": "Space Jam: A New Legacy",
@@ -61704,18 +61476,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg"
     },
     {
-        "title": "Umjolo: There Is No Cure",
-        "year": 2025,
-        "genres": "Romance, Comedy, Drama",
-        "raw_score": 4.3,
-        "weighted_score": 3.526,
-        "votes": 186,
-        "platform": "Netflix",
-        "region": "International / Global Catalog",
-        "imdb_url": "https://www.imdb.com/title/tt35520292/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/8WRKCRMBVFU7SJbnRsRbIdLzA4s.jpg"
-    },
-    {
         "title": "Umjolo: The Gone Girl",
         "year": 2024,
         "genres": "Romance, Drama, Comedy",
@@ -62253,7 +62013,7 @@
         "platform": "Netflix",
         "region": "International / Global Catalog",
         "imdb_url": "https://www.imdb.com/title/tt39385923/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/zLttIeKvJdJyacMRMUNknlL3QHW.jpg"
+        "poster_url": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
     },
     {
         "title": "Disturbia",
@@ -62554,6 +62314,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "https://www.imdb.com/title/tt12730310/",
         "poster_url": "https://image.tmdb.org/t/p/w500/ibOcE3edsTZK2wTCvuNC4n5EQs4.jpg"
+    },
+    {
+        "title": "Sunshine Girls",
+        "year": 2026,
+        "genres": "Drama (Series)",
+        "raw_score": 0.0,
+        "weighted_score": 0.0,
+        "votes": 0,
+        "platform": "Netflix",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt44230388/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
     },
     {
         "title": "Good Morning STARTO",
@@ -63396,18 +63168,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/r6uXUeBFNvEPZEOb9Uc1bBKT4xl.jpg"
     },
     {
-        "title": "The Sound of Your Heart",
-        "year": 2016,
-        "genres": "Animation (Series)",
-        "raw_score": 0.0,
-        "weighted_score": 0.0,
-        "votes": 0,
-        "platform": "Netflix",
-        "region": "Korean Cinema / K-Film",
-        "imdb_url": "N/A",
-        "poster_url": "https://image.tmdb.org/t/p/w500/8C0qWkx1qMFlMgH9XcehRoFT35t.jpg"
-    },
-    {
         "title": "Rubble & Crew",
         "year": 2023,
         "genres": "Animation, Kids, Family (Series)",
@@ -63418,6 +63178,18 @@
         "region": "Hollywood/Global English",
         "imdb_url": "N/A",
         "poster_url": "https://image.tmdb.org/t/p/w500/AbL8GIkcrAW0Q9fkmlvjuqWfVmp.jpg"
+    },
+    {
+        "title": "The Sound of Your Heart",
+        "year": 2016,
+        "genres": "Animation (Series)",
+        "raw_score": 0.0,
+        "weighted_score": 0.0,
+        "votes": 0,
+        "platform": "Netflix",
+        "region": "Korean Cinema / K-Film",
+        "imdb_url": "N/A",
+        "poster_url": "https://image.tmdb.org/t/p/w500/8C0qWkx1qMFlMgH9XcehRoFT35t.jpg"
     },
     {
         "title": "Top Boy",
@@ -63720,18 +63492,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/3Sw8hKJtrQEKj3G5SF5lcm2BQy3.jpg"
     },
     {
-        "title": "Braving the Peak",
-        "year": 2023,
-        "genres": "Documentary",
-        "raw_score": 0.0,
-        "weighted_score": 0.0,
-        "votes": 0,
-        "platform": "HBO",
-        "region": "Chinese Cinema (Mandarin)",
-        "imdb_url": "https://www.imdb.com/title/tt38820996/",
-        "poster_url": "https://image.tmdb.org/t/p/w500/4qkvv9xiZ4d2vfwWMTJjtbM1Th.jpg"
-    },
-    {
         "title": "The Ringleader: The Case of the Bling Ring",
         "year": 2023,
         "genres": "Documentary, Crime",
@@ -63984,6 +63744,30 @@
         "poster_url": ""
     },
     {
+        "title": "Point of Origin",
+        "year": 2005,
+        "genres": "Action, Adventure, Drama",
+        "raw_score": 0.0,
+        "weighted_score": 0.0,
+        "votes": 0,
+        "platform": "HBO",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt3018902/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/uWcDEBGKK8J5OKIZcILnrWQnJgJ.jpg"
+    },
+    {
+        "title": "Harry Potter",
+        "year": 2026,
+        "genres": "Sci-Fi & Fantasy, Action & Adventure (Series)",
+        "raw_score": 0.0,
+        "weighted_score": 0.0,
+        "votes": 0,
+        "platform": "HBO",
+        "region": "Hollywood/Global English",
+        "imdb_url": "https://www.imdb.com/title/tt13918446/",
+        "poster_url": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg"
+    },
+    {
         "title": "Japan's Wild Side",
         "year": 2026,
         "genres": "Documentary (Series)",
@@ -64212,18 +63996,6 @@
         "poster_url": "https://image.tmdb.org/t/p/w500/hIDni8jQUMgW6OI3nWnulIjaA0q.jpg"
     },
     {
-        "title": "Otto Bulletproof - Facing the Unknown",
-        "year": 2024,
-        "genres": "Reality TV, Documentary",
-        "raw_score": 0.0,
-        "weighted_score": 0.0,
-        "votes": 0,
-        "platform": "HBO",
-        "region": "German / European Cinema",
-        "imdb_url": "N/A",
-        "poster_url": "https://image.tmdb.org/t/p/w500/cw9BBllT7yNCJfKLdbKspDEQWdv.jpg"
-    },
-    {
         "title": "Mythos Schneeleopard",
         "year": 2024,
         "genres": "General (Series)",
@@ -64366,18 +64138,6 @@
         "region": "International / Global Catalog",
         "imdb_url": "N/A",
         "poster_url": "https://image.tmdb.org/t/p/w500/mr5awEfVDD7aH55J2Wqzo5ULM01.jpg"
-    },
-    {
-        "title": "A Caccia Di Rettili",
-        "year": 2024,
-        "genres": "Reality TV",
-        "raw_score": 0.0,
-        "weighted_score": 0.0,
-        "votes": 0,
-        "platform": "HBO",
-        "region": "German / European Cinema",
-        "imdb_url": "N/A",
-        "poster_url": "https://image.tmdb.org/t/p/w500/j7pVyn8148pWu0XMZkoYA9Tt7zH.jpg"
     },
     {
         "title": "Caught! Wild & Weird America",
@@ -64690,18 +64450,6 @@
         "region": "Hollywood/Global English",
         "imdb_url": "N/A",
         "poster_url": "https://image.tmdb.org/t/p/w500/jX4n2tVNHb5gfgsVaQD9uxmImIl.jpg"
-    },
-    {
-        "title": "Booze Hunters",
-        "year": 2021,
-        "genres": "Reality TV",
-        "raw_score": 0.0,
-        "weighted_score": 0.0,
-        "votes": 0,
-        "platform": "HBO",
-        "region": "Korean Cinema / K-Film",
-        "imdb_url": "N/A",
-        "poster_url": "https://image.tmdb.org/t/p/w500/aF8eyMh0G1LcvUpt78HT2CHBi0P.jpg"
     },
     {
         "title": "Пять с плюсом",
